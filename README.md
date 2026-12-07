@@ -3,7 +3,6 @@
 <p align="center">
   <img alt="Curso de Engenharia de Computação" src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computa%C3%A7%C3%A3o-168A95?style=for-the-badge" />
   <img alt="Universidade Tecnológica Federal do Paraná" src="https://img.shields.io/badge/Institui%C3%A7%C3%A3o-UTFPR-168A95?style=for-the-badge" />
-  <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=guilhermebaggi&amp;style=for-the-badge&amp;color=168A95&amp;label=Visitas" />
 </p>
 
 <p align="center">
@@ -32,6 +31,8 @@
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-168A95?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-168A95?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-168A95?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" />
   <img alt="Ollama" src="https://img.shields.io/badge/Ollama-168A95?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" />
   <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-168A95?style=for-the-badge" />
   <img alt="Sentence Transformers" src="https://img.shields.io/badge/Sentence%20Transformers-168A95?style=for-the-badge" />
@@ -40,10 +41,12 @@
 <h3 align="center">Desenvolvimento</h3>
 
 <p align="center">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-168A95?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-168A95?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" />
   <img alt="React" src="https://img.shields.io/badge/React-168A95?style=for-the-badge&amp;logo=react&amp;logoColor=white" />
   <img alt="Angular" src="https://img.shields.io/badge/Angular-168A95?style=for-the-badge&amp;logo=angular&amp;logoColor=white" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-168A95?style=for-the-badge&amp;logo=django&amp;logoColor=white" />
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-168A95?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-168A95?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-168A95?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-168A95?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
 </p>
 
@@ -51,9 +54,8 @@
 
 <p align="center">
   <img alt="ESP32" src="https://img.shields.io/badge/ESP32-168A95?style=for-the-badge&amp;logo=espressif&amp;logoColor=white" />
-  <img alt="MPU6050" src="https://img.shields.io/badge/MPU6050-168A95?style=for-the-badge" />
-  <img alt="I²C" src="https://img.shields.io/badge/I%C2%B2C-168A95?style=for-the-badge" />
-  <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-168A95?style=for-the-badge" />
+  <img alt="MSP430" src="https://img.shields.io/badge/MSP430-168A95?style=for-the-badge" />
+  <img alt="STM32" src="https://img.shields.io/badge/STM32-168A95?style=for-the-badge&amp;logo=stmicroelectronics&amp;logoColor=white" />
 </p>
 
 ---
